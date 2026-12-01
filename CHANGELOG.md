@@ -13,3 +13,7 @@ SC-NC-RESEARCH — repository foundation
 ## [Unreleased]
 
 Repository foundation and validation tooling are being prepared. There is no released package, experiment runner, hypothesis registry, research package, registered record format or hosted service.
+
+### Changed
+
+- The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, pytest to 9.2.0, types-jsonschema to 4.26.0.20261006, virtualenv to 21.14.13 and zizmor to 1.32.0; the rejection lock moves coverage to 7.17.3; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
