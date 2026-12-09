@@ -20,6 +20,7 @@ SC-NC-RESEARCH — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-nc-research)](https://api.reuse.software/info/github.com/anulum/sc-nc-research)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17636/badge)](https://www.bestpractices.dev/projects/17636)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24988737.svg)](https://doi.org/10.5281/zenodo.24988737)
 
 SC-NC Research is being built as the research layer split out of SC-NeuroCore: the hypothesis manifests and scoped experiments that frame exploratory work, and the research packages that build on every other SC-NC repository. It imports the SC-NC repositories before it in the split order, from SC-NC Core to SC-NC Bench. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed experiment runner, hypothesis registry, research package or qualified record schema.
 
@@ -78,7 +79,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
 ## Licence
