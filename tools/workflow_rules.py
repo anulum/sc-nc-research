@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-PROVENANCE_SHA256 = "062e20bf99c627bedf5772520b15a3b5ba23201b1ce8865780b80e4201316b2f"
+PROVENANCE_SHA256 = "9669ee849a94b4904e7badc96b3516f02e5641a90a2173825f18367e52c7237a"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -30,7 +30,7 @@ SCORECARD = (
     "docker://ghcr.io/ossf/scorecard-action@sha256:"
     "1e1481c65fc2407d3fd6ab18a23c741eb4d1c0d9359ebafc4b3ab13aa61d8627"
 )
-UV_CHECKSUM = "0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee"
+UV_CHECKSUM = "f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9"
 MAX_BYTES = 262_144
 
 
@@ -137,7 +137,7 @@ def _action_valid(action: str, inputs: object) -> bool:
         return inputs == {"persist-credentials": False, "fetch-depth": 0}
     if action == SETUP_UV:
         return (
-            inputs.get("version") == "0.13.12"
+            inputs.get("version") == "0.13.13"
             and inputs.get("python-version") == "3.13.16"
             and inputs.get("checksum") == UV_CHECKSUM
             and inputs.get("python-arch") == "x86_64"
