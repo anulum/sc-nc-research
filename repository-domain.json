@@ -13,10 +13,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SC-NC-RESEARCH",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "bf04c63e65c3fc40b823d6cc4783aee63a2a90f850616bb19055bfb6c6dded9d",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "2fbcd99f923a6aa48dc20dec1565b0b58c96ef4c3b99bd1345d0261f0f327b36",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
